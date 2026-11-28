@@ -1,4 +1,4 @@
-# Phosphor
+# Phosphor 0.619
 
 **A native macOS terminal emulator with a GPU-driven phosphor CRT simulation.**
 
