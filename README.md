@@ -1,14 +1,3 @@
-
-
-
-
-https://github.com/user-attachments/assets/c0c84c6e-f75e-460f-8433-9962da90c92b
-
-
-https://github.com/user-attachments/assets/67db585e-f0f5-4645-9bad-009b91a3ccc9
-
-<img width="1314" height="621" alt="Screenshot 2026-12-14 at 10 28 45 PM" src="https://github.com/user-attachments/assets/235b307a-a6ce-483c-a55a-453f317c3089" />
-
 [README.md](https://github.com/user-attachments/files/36359002/README.md)
 
 # Phosphor
@@ -18,6 +7,12 @@ https://github.com/user-attachments/assets/67db585e-f0f5-4645-9bad-009b91a3ccc9
 Phosphor brings the visual character of classic monochrome computer terminals to modern Macs. It is a fully interactive terminal emulator, not a screensaver or a visual filter applied to another terminal.
 
 Rather than simply drawing text with a glowing outline, Phosphor treats the display as an illuminated phosphor surface. Characters deposit light, previously illuminated pixels retain energy, and that energy gradually fades. Scrolling text, moving cursors and changing screen contents leave behind luminous afterimages, much like a vintage CRT.
+[
+](https://github.com/user-attachments/assets/c0c84c6e-f75e-460f-8433-9962da90c92b
+
+https://github.com/user-attachments/assets/67db585e-f0f5-4645-9bad-009b91a3ccc9
+
+<img width="1314" height="621" alt="Screenshot 2026-12-14 at 10 28 45 PM" src="https://github.com/user-attachments/assets/235b307a-a6ce-483c-a55a-453f317c3089" />)
 
 Written in Objective-C and built on Apple's native Cocoa, Core Text and Metal frameworks, Phosphor runs directly on macOS without Electron, a browser engine or third-party runtime dependencies.
 
