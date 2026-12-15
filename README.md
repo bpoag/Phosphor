@@ -12,7 +12,7 @@ https://github.com/user-attachments/assets/c0c84c6e-f75e-460f-8433-9962da90c92b
 
 https://github.com/user-attachments/assets/67db585e-f0f5-4645-9bad-009b91a3ccc9
 
-<img width="1314" height="621" alt="Screenshot 2026-12-14 at 10 28 45 PM" src="https://github.com/user-attachments/assets/235b307a-a6ce-483c-a55a-453f317c3089" />)
+<img width="1314" height="621" alt="Screenshot 2026-12-14 at 10 28 45 PM" src="https://github.com/user-attachments/assets/235b307a-a6ce-483c-a55a-453f317c3089" />
 
 Written in Objective-C and built on Apple's native Cocoa, Core Text and Metal frameworks, Phosphor runs directly on macOS without Electron, a browser engine or third-party runtime dependencies.
 
