@@ -7,8 +7,8 @@
 Phosphor brings the visual character of classic monochrome computer terminals to modern Macs. It is a fully interactive terminal emulator, not a screensaver or a visual filter applied to another terminal.
 
 Rather than simply drawing text with a glowing outline, Phosphor treats the display as an illuminated phosphor surface. Characters deposit light, previously illuminated pixels retain energy, and that energy gradually fades. Scrolling text, moving cursors and changing screen contents leave behind luminous afterimages, much like a vintage CRT.
-[
-](https://github.com/user-attachments/assets/c0c84c6e-f75e-460f-8433-9962da90c92b
+
+https://github.com/user-attachments/assets/c0c84c6e-f75e-460f-8433-9962da90c92b
 
 https://github.com/user-attachments/assets/67db585e-f0f5-4645-9bad-009b91a3ccc9
 
